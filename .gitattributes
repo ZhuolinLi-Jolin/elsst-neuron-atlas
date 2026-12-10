@@ -1,0 +1,4 @@
+# Keep every file byte-identical on every platform. lexicon/FROZEN.txt records
+# SHA-256 hashes of files with mixed LF and CRLF line endings, and automatic
+# line-ending conversion would change them on checkout.
+* -text

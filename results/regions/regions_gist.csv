@@ -1,0 +1,128 @@
+region,auto_name,gist
+R001,HAPPINESS(+) / ENVIRONMENTAL QUALITY(+) / QUALITY OF LIFE(+),valence: good vs bad
+R002,EDUCATION[T](+) / DROPPING OUT (EDUCATION)[T](+) / EDUCATIONAL ENVIRONMENT[T](+),"education, school"
+R003,MASCULINITY(−) / FEMININITY(+) / WOMEN(+),female vs male
+R006,STATE CONTROL(+) / IMPRISONMENT(+) / CENSORSHIP(+),freedom vs control
+R007,PURCHASING[T](+) / PUBLIC SECTOR(−) / PRIVATE SECTOR(+),"market, commerce"
+R008,SINGLES (LIFESTYLE)[T](+) / LONELINESS(+) / SINGLES (CIVIL STATUS)[T](+),"single, alone"
+R011,SOCIAL STATUS(+) / LOW INCOME(−) / WEALTHY PERSONS(+),high vs low status
+R012,MEDICAL SCIENCES[T](+) / PATIENTS[T](+) / ILL HEALTH[T](+),"medicine, illness"
+R013,ELDERLY[T](+) / AGE(+) / YOUTH(−),old age
+R014,ATTENDANCE(+) / FURNISHED ACCOMMODATION(+) / MEMORY(+),"absence, lack"
+R015,NATIONALISM(+) / INTERNATIONALISM(−) / GLOBALIZATION(−),local vs global
+R016,MARINE ACCIDENTS[T](+) / MARINE TRAFFIC[T](+) / SEAS[T](+),"sea, shipping"
+R017,LABOUR AND EMPLOYMENT[T](+) / ACCIDENTS AT WORK[T](+) / RETIREMENT(−),"work, employment"
+R018,OBJECTIVES[T](+) / EDUCATIONAL OBJECTIVES[T](+) / PUNISHMENT OBJECTIVES[T](+),"goals, objectives"
+R019,DEATH(+) / IMMORTALITY(−) / GRIEF(+),death
+R022,FOOD AND NUTRITION[T](+) / FAMINE[T](+) / HEALTHY EATING[T](+),"food, nutrition"
+R023,PARTNER'S EMPLOYMENT[T](+) / COOPERATION(+) / PARTNER'S AGE[T](+),"partner, cooperation"
+R025,SCIENTIFIC RESEARCH[T](+) / MATHEMATICS[T](+) / RESEARCH FACILITIES[T](+),"science, research"
+R028,CONSUMPTION(+) / SAVINGS(−) / DEBTS(+),"saving, preservation"
+R029,SOCIAL SUPPORT(+) / FINANCIAL SUPPORT[T](+) / STATE AID[T](+),"help, support"
+R031,LISTENING TO MUSIC[T](+) / RADIO LISTENING[T](+) / AUDIO EQUIPMENT[T](+),"sound, listening"
+R032,ELECTRICAL ENERGY CONSUMPTION[T](+) / ELECTRIC POWER SUPPLY[T](+) / ELECTRIC LIGHTING[T](+),"electricity, mixed with elect- words (spelling)"
+R033,PRIVATE OWNERSHIP(+) / PUBLIC OWNERSHIP(−) / PRIVATIZATION(+),private ownership
+R034,PACIFISM(+) / AGGRESSIVENESS(−) / ANGER(−),peace vs aggression
+R035,INNOVATION(+) / ORTHODOXY(−) / MODERNIZATION(+),tradition
+R037,DIGITAL GAMES[T](+) / ONLINE BANKING[T](+) / ONLINE SOCIAL NETWORKS[T](+),"online, digital"
+R038,CREATIVITY(+) / INNOVATION(+) / CREATIVITY[T](+),"creativity, innovation"
+R040,FAITH SCHOOLS[T](+) / RELIGIOUS BUILDINGS[T](+) / PREDESTINATION[T](−),religion
+R042,LANGUAGES[T](+) / READING SKILLS[T](−) / SECOND LANGUAGES[T](+),language
+R043,LUCK[T](+) / LUCK(+) / PREDESTINATION[T](+),"chance, luck"
+R044,ATMS[T](+) / DIGITAL GAMES[T](+) / ARTIFICIAL INTELLIGENCE[T](+),"automation, machines"
+R045,ENDOCRINE DISORDERS[T](+) / UROGENITAL DISORDERS[T](+) / THERMAL INSULATION[T](−),plural vs singular nouns (grammar)
+R051,"POLITICAL, SOCIAL AND ECONOMIC ISSUES[T](+) / MEDIEVAL HISTORY[T](−) / WOMEN'S RIGHTS[T](−)","-al/-ic adjectives of fields: economic, political… (word form)"
+R055,"ECONOMIC, SOCIAL AND CULTURAL RIGHTS[T](+) / CUSTOMERS[T](−) / WOMEN[T](−)","users, patients, customers"
+R057,TESTS[T](+) / BREATHALYSER TESTING[T](+) / ANIMAL TESTING[T](+),"test, trial"
+R058,REPUBLIC(−) / MONARCHY(+) / MONARCHY[T](+),monarchy
+R059,TAXATION[T](+) / HUNTING[T](+) / EXPLOITATION(+),"tax, mixed with -ax words (spelling)"
+R064,INCOME DISTRIBUTION(+) / SOCIAL INEQUALITY(−) / EQUAL OPPORTUNITY(+),equality
+R066,ARMED FORCES[T](+) / MILITARY SERVICE[T](+) / MILITARISM(+),military
+R067,TRUST(+) / INTERPERSONAL TRUST(+) / TRUST IN GOVERNMENT(+),trust vs suspicion
+R070,AIR TRANSPORT[T](+) / DRONES[T](+) / BREATHALYSER TESTING[T](+),air transport
+R074,FEAR(+) / ANXIETY(+) / POSTNATAL DEPRESSION[T](−),"fear, anxiety"
+R076,COMPREHENSION(+) / KNOWLEDGE (AWARENESS)(+) / CONFUSION(−),"understanding, knowledge"
+R077,RISK(+) / RESILIENCE(−) / RHYTHM METHOD (BIRTH CONTROL)[T](+),"risk, danger"
+R078,SLAVERY(+) / OBESITY(−) / ECONOMIC GROWTH(−),"slavery, mixed with sl- words (spelling)"
+R079,ETHNIC GROUPS[T](+) / ETHNIC MINORITIES[T](+) / CULTURAL PLURALISM(+),"ethnicity, race"
+R080,RENTED ACCOMMODATION(+) / HOME OWNERSHIP(−) / LEASES[T](+),renting
+R085,SHARES[T](+) / HOME SHARING[T](+) / ELECTRONIC MAIL[T](−),"sharing, shares, mixed with sh- words (spelling)"
+R086,CONCENTRATION(+) / MONOPOLIES(+) / FEDERALISM(−),"focus, attention"
+R088,TOLERANCE(+) / PREJUDICE(−) / SOCIAL EXCLUSION(−),"acceptance, tolerance"
+R089,TIME[T](+) / MEDIEVAL HISTORY[T](+) / RETIREMENT AGE[T](+),time
+R090,EVALUATION[T](+) / EDUCATIONAL ASSESSMENT[T](+) / JOB EVALUATION[T](+),"evaluation, assessment"
+R091,AGE(+) / YOUTH(−) / JUVENILE DETENTION FACILITIES[T](−),youth
+R094,RETIREMENT(+) / RETIREMENT[T](+) / RETIREMENT AGE[T](+),"retirement, withdrawal, mixed with ret- words (spelling)"
+R096,BACTERIAL AND VIRUS DISEASES[T](+) / ILL HEALTH[T](+) / HEALTH(−),infectious disease
+R099,DISCUSSION GROUPS[T](+) / ETHNIC GROUPS[T](+) / ENVIRONMENTAL MOVEMENTS[T](+),"group, team"
+R101,PERSONNEL POLICY[T](+) / EMPLOYEES(+) / EMPLOYERS(−),"staff, employees"
+R103,CONSUMPTION(+) / ENERGY CONSUMPTION[T](+) / CONSUMER ACTION[T](+),consumption
+R105,HUNTING[T](+) / ANIMAL TESTING[T](+) / ANIMAL BREEDING[T](+),animals
+R107,DOMESTIC TRADE[T](+) / HOMOSEXUALITY[T](+) / DOMESTIC VIOLENCE[T](+),"home, housing, mixed with hom- words (spelling)"
+R109,COMMUNISM(+) / CAPITALISM(−) / MONARCHY(−),communism vs royalty
+R110,ENVIRONMENTAL MOVEMENTS[T](+) / POLLUTION(+) / ENVIRONMENTAL QUALITY(−),"environment, pollution"
+R111,OBLIGATIONS[T](+) / RESPONSIBILITY(+) / DEBTS(+),"duty, obligation"
+R112,DANCE[T](+) / LISTENING TO MUSIC[T](+) / AUDIO EQUIPMENT[T](+),"dance, music"
+R113,FORECASTING[T](+) / WEATHER FORECASTING[T](+) / FREE WILL(−),"forecasting, future"
+R114,DEBTS(+) / SAVINGS(−) / PROFITS(−),"debt, borrowing"
+R116,MINORITY GROUPS(+) / MONOPOLIES(−) / PRIMARY EDUCATION[T](−),"majority, mainstream"
+R119,OBESITY(+) / RIGHT TO PROPERTY[T](+) / HEALTHY EATING[T](−),"weight, obesity"
+R120,DEATH(+) / HAPPINESS[T](+) / LIFESTYLES[T](−),"life, living"
+R121,PARTICIPATION(+) / POLITICAL PARTICIPATION(+) / POLITICAL INTEREST(+),participation
+R122,ATTENDANCE(+) / EDUCATIONAL ATTENDANCE[T](+) / ACHIEVEMENT[T](+),"attendance, mixed with att- words (spelling)"
+R123,ANNIVERSARIES[T](+) / WEDDINGS[T](+) / HAPPINESS[T](+),celebration
+R126,SKILLED WORKERS(+) / UNSKILLED WORKERS(−) / ABILITY[T](+),skill
+R131,PROGRESS(+) / CONSERVATISM(−) / MODERNIZATION(+),progress
+R132,GAMBLING[T](+) / FINANCING[T](+) / PURCHASING[T](+),-ing gerunds (grammar)
+R133,RENEWABLE ENERGY(−) / NON-RENEWABLE ENERGY(+) / ENERGY SUPPLY[T](+),"oil, fossil fuel"
+R135,INCOME DISTRIBUTION[T](+) / POLITICAL UNIFICATION(−) / RELATIONSHIP BREAKDOWN(+),"distribution, division"
+R136,FATIGUE (PHYSIOLOGY)(+) / WORK-LIFE BALANCE(−) / BOREDOM(+),fatigue
+R137,FAMINE(+) / SHORTAGES(+) / FOOD INSECURITY(+),abundance
+R139,DECOLONIZATION(+) / COOPERATION[T](−) / COOPERATION(−),"colonialism, mixed with col- words: colonial, college… (spelling)"
+R140,TAXATION[T](+) / INCOME DISTRIBUTION[T](+) / OBLIGATIONS[T](+),"tax, revenue"
+R141,MANUAL WORKERS(+) / OPPOSITION PARTIES(+) / PERSONNEL POLICY[T](−),"management, leadership"
+R142,AUTONOMY AT WORK(+) / RIGHT TO PRIVACY(+) / TOTALITARIANISM(−),"surveillance, monitoring"
+R143,IDEALISM(+) / FICTION(+) / DISINFORMATION(+),"practical, real"
+R144,ONLINE SOCIAL NETWORKS[T](+) / SOCIAL NETWORKS[T](+) / SOCIAL MOBILITY[T](+),"role, duties, mixed with rol- words (spelling)"
+R145,NUCLEAR PHYSICS[T](+) / NUCLEAR ENERGY[T](+) / CHEMICALS[T](+),"nuclear, physics"
+R146,COGNITIVE PROCESSES[T](+) / MENTALLY ILL[T](+) / EMOTIONAL STATES[T](+),"mental, psychological"
+R149,ANGER(+) / POSTNATAL DEPRESSION[T](−) / APATHY(−),"anger, mixed with eng- words (spelling)"
+R156,ECONOMIC ACTIVITY[T](+) / LEISURE TIME ACTIVITIES[T](+) / FATIGUE (PHYSIOLOGY)(−),"activity, active"
+R157,EVALUATION[T](+) / FORECASTING[T](+) / COOPERATION[T](+),assessment nouns: -tion/-ment
+R158,STATE CONTROL(+) / FULL-TIME EMPLOYMENT(+) / PROGRESS(−),"regulation, mixed with reg- words (spelling)"
+R162,GRAPHIC AND AUDIO-VISUAL ARTS EDUCATION[T](+) / VISUAL ARTS[T](+) / STREAMING (MEDIA)[T](+),"visual, image"
+R163,OFFICE BUILDINGS[T](+) / POST OFFICES[T](+) / MANUAL WORKERS(−),"office, mixed with off- words (spelling)"
+R166,PERSONALITY TRAITS[T](+) / RIGHT TO PROPERTY[T](+) / LOCUS OF CONTROL[T](−),"traits, characteristics"
+R167,EDUCATIONAL INSTITUTION BUDGETS[T](+) / EDUCATIONAL LABORATORIES[T](+) / EDUCATIONAL INCOME[T](+),"school, church, court, hospital…"
+R168,POLITICAL LEADERS[T](+) / LEASES[T](+) / LOCUS OF CONTROL[T](−),"leadership, mixed with lea- words (spelling)"
+R172,WASTE DISPOSAL AND HANDLING[T](+) / WASTE COLLECTION[T](+) / ENVIRONMENTAL QUALITY(−),waste
+R173,MOBILE PHONES[T](+) / MOBILE PHONE NETWORKS[T](+) / SOCIAL MOBILITY[T](+),"mobile, phone"
+R179,AUDIENCES[T](+) / TELEVISION VIEWING[T](+) / RADIO LISTENING[T](+),"audience, viewers"
+R180,RIGHT TO PROPERTY[T](+) / MORAL CONCEPTS[T](+) / TRADE UNION RIGHTS[T](+),right vs wrong
+R181,FREEDOM OF RESIDENCE[T](+) / FORCED MIGRATION(−) / INTERNATIONAL RECRUITMENT[T](−),choice
+R182,NON-VERBAL LANGUAGE[T](+) / CONFERENCES[T](+) / INDUSTRIES[T](−),"sign, contract"
+R183,STANDARD OF LIVING[T](+) / FULL-TIME EMPLOYMENT(+) / HAPPINESS[T](−),standards
+R184,UNITARY STATE(−) / FEDERALISM(+) / DECENTRALIZATION(+),central
+R185,LITERACY(+) / LANGUAGE SKILLS[T](−) / READING SKILLS[T](+),"reading, literacy"
+R186,SLAVERY(+) / RENTED ACCOMMODATION(−) / EMPLOYERS(+),"masters, dominance"
+R190,IMPRISONMENT(+) / CRIMINALS[T](+) / WEALTH(−),prison
+R192,MENTAL DISORDERS[T](+) / MENTALLY ILL[T](+) / COGNITIVE PROCESSES[T](+),psychiatric illness
+R194,ROAD ACCIDENTS[T](+) / AUTONOMOUS VEHICLES[T](+) / MOBILE PHONES[T](+),cars
+R200,ETHICS[T](+) / EXPLOITATION(−) / FEAR(−),"ethics, morality"
+R202,PRIMARY EDUCATION[T](+) / PRE-PRIMARY EDUCATION[T](+) / POST-SECONDARY NON-TERTIARY EDUCATION[T](−),first vs second
+R205,IMPERIALISM(+) / DECOLONIZATION(−) / IRREGULAR MIGRANTS[T](+),"empire, mixed with imp- words (spelling)"
+R208,RESILIENCE(+) / DISADVANTAGED GROUPS(−) / VOTING[T](−),vulnerability
+R209,MEMORY(+) / RECYCLING[T](+) / PROBLEM SOLVING[T](−),memory
+R210,INTELLIGENCE(+) / IMMERSIVE TECHNOLOGY[T](−) / FEAR(−),intelligence
+R211,BACTERIAL AND VIRUS DISEASES[T](+) / VOTING[T](+) / VEGETARIANISM(+),"virus, mixed with vi- words (spelling)"
+R212,FEAR(+) / RISK(−) / PACIFISM(+),courage
+R213,VASCULAR DISEASES[T](+) / PARTICLE PHYSICS[T](+) / SOCIAL STATUS(−),height: high/low
+R216,DROPPING OUT (EDUCATION)(+) / CONSERVATISM(+) / TRANSITION ECONOMIES[T](−),"graduation, mixed with grad- words (spelling)"
+R217,PAIN(+) / HAPPINESS[T](+) / PSYCHOLOGICAL WELL-BEING(−),pain
+R218,JOB EVALUATION[T](+) / SEASONS[T](+) / VELOCITY[T](+),"measurement, mixed with mea- words (spelling)"
+R219,CREDIT CARD USE[T](+) / MONOPOLIES(+) / INSOLVENCIES(+),"card, mixed with car- words (spelling)"
+R220,RECYCLING[T](+) / DISMISSAL(−) / ECONOMIC GROWTH(−),"words starting with rec-: recycling, recruitment… (spelling)"
+R221,PHYTOGEOGRAPHY[T](+) / PHYTOPATHOLOGY[T](+) / VEGETARIANISM(+),"words starting with pla-: plan, plant, plastic (spelling)"
+R222,NEUTRALITY(+) / ASSISTANCE ALARM SYSTEMS[T](−) / ALCOHOLISM[T](−),"words starting with al-: alcohol, alarm… (spelling)"
+R223,ELECTRONIC MESSAGING[T](+) / NON-VERBAL LANGUAGE[T](−) / CONFERENCES[T](−),"messages, communication, mixed with mes-/mas- words (spelling)"
+R224,INTERNET ADVERTISING[T](+) / AGE(+) / IMMORTALITY(+),"words starting with o-: ocean, office… (spelling)"

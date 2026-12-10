@@ -1,0 +1,10 @@
+active concepts: 3451
+B written: 269
+B_ok: 267
+B_unreadable: 2
+T_ok: 2610
+T_single_word: 608
+T_unreadable: 233
+B words kept 2648, dropped 697 (20.8%)
+B unreadable: HETEROSEXUALITY, HOMOSEXUALITY
+sha256 elsst_poles.json: 889f59bc13142934c355b27fc222d3c799f6f89a5f6ef701ab768855d5e0f4c4

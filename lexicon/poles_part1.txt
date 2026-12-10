@@ -1,0 +1,73 @@
+# Two-pole (B) lists, part 1: ELSST labels ABILITY .. FOOD BANKS
+# Format: LABEL | pole A words (the concept as named) | pole B words (its opposite) | source
+# source: written = written by Claude under the rules in lexicon/README.md; elsst_pair = opposite pair present in ELSST itself
+ABILITY | able, capable, skilled, competent, talented, proficient, gifted | unable, incapable, incompetent, unskilled, inept, clumsy | written
+ACCOUNTABILITY | accountable, accountability, responsible, transparent, answerable, scrutiny | unaccountable, impunity, opaque, secretive, unchecked | written
+ACHIEVEMENT | achieve, achievement, success, succeed, accomplish, accomplishment, excel | fail, failure, underachievement, setback, flop | written
+ADDICTION | addiction, addicted, dependence, craving, compulsive, hooked | sober, sobriety, abstinence, abstinent, moderation, recovery | written
+AGE | old, elderly, aged, senior, older, ageing | young, youthful, youth, younger, juvenile | written
+AGGRESSIVENESS | aggressive, hostile, violent, combative, belligerent, aggression | peaceful, gentle, calm, docile, passive, mild | written
+ANGER | anger, angry, rage, furious, outrage, irritated, resentment | calm, calmness, serene, peaceful, content, tranquil | written
+ANTISOCIAL BEHAVIOUR | antisocial, disruptive, vandalism, hooligan, rude, delinquent | prosocial, helpful, polite, considerate, courteous, cooperative | elsst_pair
+ANXIETY | anxious, anxiety, worried, nervous, fearful, tense, worry | calm, relaxed, confident, serene, composed, secure | written
+APATHY | apathy, apathetic, indifferent, indifference, passive, disengaged | enthusiasm, enthusiastic, engaged, interested, passionate, eager | written
+ASPIRATION | aspiration, ambition, ambitious, aspire, striving, aspiring | resignation, complacent, complacency, unambitious, resigned | written
+ATHEISM | atheism, atheist, atheists, secular, unbeliever, irreligious | believer, believers, faith, religious, devout, theism | written
+ATTENDANCE | attend, attendance, present, attending, attended | absent, absence, absentee, truant, truancy, absenteeism | written
+AUTHORITARIANISM | authoritarian, autocratic, dictatorial, repressive, totalitarian, tyranny | democratic, liberal, pluralist, free, egalitarian, pluralism | written
+AUTHORITY | authority, obey, obedience, command, power, deference | defiance, disobedience, rebellion, revolt, resistance, dissent | written
+AUTONOMY AT WORK | autonomy, independence, discretion, freedom, independent | supervision, micromanagement, oversight, monitored, controlled | written
+BOREDOM | bored, boredom, boring, dull, tedious, monotonous | interested, excited, exciting, engaging, fascinating, stimulating | written
+CAPITALISM | capitalism, capitalist, market, markets, profit, private, entrepreneurs | socialism, socialist, communism, communist, collectivism, collective | written
+CENSORSHIP | censorship, censored, banned, suppression, restricted, censor | uncensored, openness, transparency, freedom, free, unrestricted | written
+COLONIALISM | colonial, colonialism, imperialism, empire, colonies, imperial | independence, decolonization, sovereignty, liberation, autonomy | written
+COLONIZATION | colonization, colonize, colonized, colonists, settlers, conquest | decolonization, independence, liberation, sovereignty, emancipation | elsst_pair
+COMMUNISM | communism, communist, socialist, collectivism, marxist, soviet | capitalism, capitalist, market, liberal, private, entrepreneurs | written
+COMPREHENSION | understand, understanding, comprehension, grasp, clarity, comprehend | confusion, misunderstanding, incomprehension, confused, puzzled, baffled | written
+CONCENTRATION | concentration, focus, focused, attention, attentive, concentrate | distraction, distracted, inattentive, inattention, unfocused | written
+CONFLICT | conflict, dispute, hostility, clash, confrontation, tension, feud | harmony, cooperation, peace, consensus, agreement, reconciliation | written
+CONFUSION | confusion, confused, bewildered, puzzled, perplexed, disoriented | clarity, clear, understanding, certainty, lucid, coherent | written
+CONSCRIPTION | conscription, draft, compulsory, mandatory, conscripts, drafted | voluntary, volunteer, volunteers, professional, optional | written
+CONSERVATISM | conservative, conservatism, traditional, traditionalist, conservatives, orthodox | progressive, liberal, radical, reformist, progressives, liberals | written
+CONSUMPTION | consumption, consume, spending, purchases, consumer, consuming | saving, savings, thrift, frugality, frugal, saved | written
+COOPERATION | cooperation, cooperate, collaboration, partnership, teamwork, mutual | competition, rivalry, confrontation, antagonism, conflict, competing | written
+CORRUPTION | corruption, corrupt, bribery, bribes, graft, fraud, embezzlement | integrity, honest, honesty, transparency, clean, accountable | written
+CREATIVITY | creative, creativity, imaginative, innovative, original, inventive | conventional, unoriginal, uncreative, rigid, routine, mundane | written
+CULTURAL PLURALISM | diversity, pluralism, multicultural, diverse, plural, multiculturalism | homogeneity, uniform, monocultural, assimilation, homogeneous, uniformity | written
+DEATH | death, dead, died, dying, deceased, mortality | life, alive, living, birth, born, survival | written
+DEBTS | debt, debts, owe, indebted, borrowing, loans, arrears | savings, solvent, wealth, surplus, assets, saving | written
+DECENTRALIZATION | decentralized, decentralization, devolution, devolved, local, regional | centralized, centralization, central, centralised, centralisation | written
+DECOLONIZATION | decolonization, independence, liberation, sovereignty, emancipation | colonization, colonial, colonialism, imperialism, conquest, colonies | elsst_pair
+DEFLATION | deflation, deflationary, falling, cheaper, declining | inflation, inflationary, rising, soaring, hyperinflation | written
+DEMOCRACY | democracy, democratic, elections, voting, pluralism, parliamentary | dictatorship, authoritarian, tyranny, autocracy, dictator, totalitarian | written
+DEPRESSION | depression, depressed, sad, hopeless, despair, gloomy, miserable | happy, cheerful, joyful, optimistic, content, upbeat, hopeful | written
+DEVELOPED COUNTRIES | developed, rich, wealthy, industrialized, advanced, affluent, industrial | developing, poor, impoverished, underdeveloped, backward, poorer | written
+DEVELOPING COUNTRIES | developing, poor, impoverished, underdeveloped, poorer, emerging | developed, rich, wealthy, industrialized, advanced, affluent | written
+DISADVANTAGED GROUPS | disadvantaged, deprived, marginalized, vulnerable, underprivileged, excluded | privileged, advantaged, elite, affluent, dominant, wealthy | written
+DISARMAMENT | disarmament, disarm, demilitarization, demobilization, disarming | armament, rearmament, militarization, buildup, arming, rearm | written
+DISCIPLINE | discipline, disciplined, order, obedience, strict, orderly | indiscipline, disorder, unruly, chaos, lax, disorderly | written
+DISCRIMINATION | discrimination, discriminate, prejudice, bias, racism, exclusion | equality, equal, fairness, inclusion, tolerance, impartial | written
+DISINFORMATION | disinformation, misinformation, propaganda, falsehood, fake, lies | truth, accurate, facts, factual, reliable, verified | written
+DISMISSAL | dismissal, dismissed, fired, sacked, layoff, layoffs | hired, hiring, recruitment, appointed, recruited | written
+DIVORCE | divorce, divorced, separation, separated, divorcing | marriage, married, wedding, marry, wed | written
+DROPPING OUT (EDUCATION) | dropout, dropouts, dropping, quit, leaving, abandon | completion, graduate, graduation, completing, graduated | written
+DRUNKENNESS | drunk, drunken, intoxicated, drunkenness, inebriated, intoxication | sober, sobriety, abstinent, teetotal, abstinence | written
+ECONOMIC GROWTH | growth, expansion, boom, prosperity, growing, booming | recession, decline, contraction, stagnation, slump, downturn | written
+ECONOMIC RECESSION | recession, downturn, slump, depression, contraction, crisis | boom, growth, recovery, expansion, prosperity, booming | written
+EDUCATIONAL LEVELS | educated, literate, graduate, qualified, schooled, learned | uneducated, illiterate, unqualified, unschooled, ignorant | written
+ELITE | elite, privileged, aristocracy, upper, wealthy, powerful, elites | masses, ordinary, common, commoners, working, poor | written
+EMPLOYMENT | employment, employed, jobs, working, hired, job | unemployment, unemployed, jobless, idle, redundancy, layoffs | elsst_pair
+ENVIRONMENTAL QUALITY | clean, pristine, unpolluted, green, healthy, fresh | polluted, pollution, contaminated, dirty, toxic, filthy | written
+EQUAL OPPORTUNITY | equal, equality, fairness, fair, meritocracy, opportunity | discrimination, unequal, inequality, unfair, privilege, nepotism | written
+ETHNOCENTRISM | ethnocentrism, ethnocentric, chauvinism, nationalism, xenophobia, insular | cosmopolitan, multicultural, tolerance, openness, relativism, tolerant | written
+EUROPEAN INTEGRATION | integration, unity, union, federalism, cooperation, federal | sovereignty, nationalism, exit, independence, separation, secession | written
+EXPLOITATION | exploitation, exploit, exploited, abuse, oppression, exploitative | fairness, fair, equitable, respect, dignity, decent | written
+FAMILY COHESION | cohesion, close, united, harmony, bonding, closeness | estranged, estrangement, conflict, breakdown, dysfunctional, alienation | written
+FAMINE | famine, hunger, starvation, starving, malnutrition, hungry | abundance, plenty, surplus, fed, nourished, abundant | written
+FASCISM | fascism, fascist, fascists, nazi, nazis, totalitarian | democracy, democratic, liberal, antifascist, liberals | written
+FATIGUE (PHYSIOLOGY) | tired, fatigue, exhausted, exhaustion, weary, sleepy | energetic, rested, refreshed, alert, lively, vigorous | written
+FEAR | fear, afraid, scared, frightened, terrified, fearful | brave, courage, courageous, fearless, bold, confident | written
+FEDERALISM | federal, federalism, devolution, states, autonomy, federation | centralized, unitary, central, centralism, centralization | written
+FEMININITY | feminine, femininity, female, womanly, women, woman | masculine, masculinity, male, manly, men, man | written
+FERTILITY | fertility, fertile, pregnancy, conceive, conception, pregnant | infertility, infertile, sterile, childless, sterility | elsst_pair
+FICTION | fiction, fictional, novel, imaginary, invented, novels | nonfiction, factual, documentary, real, true, facts | elsst_pair

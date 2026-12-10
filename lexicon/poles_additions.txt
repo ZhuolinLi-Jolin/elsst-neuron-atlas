@@ -1,0 +1,44 @@
+# Additions after the single-token filter, written BEFORE any lens readout (2026-12-06).
+# Reason: these 40 two-pole lists fell below 3 single-token words per pole because the
+# original antonyms are multi-token in the Qwen3.5 tokenizer (e.g. unskilled, pacifism).
+# Format: LABEL | words appended to pole A | words appended to pole B
+# HETEROSEXUALITY and HOMOSEXUALITY have no single-token third word for the heterosexual
+# pole (heterosexuals, cisgender, straights, hetero are all multi-token) and stay unreadable.
+ASPIRATION | | passive, indifferent, settled
+CONCENTRATION | | scattered, careless, wandering, absent
+CULTURAL PLURALISM | | conformity, standardized, identical
+DECENTRALIZATION | | national, concentrated, hierarchical, top
+DISARMAMENT | dismantle, reduction, abolition, treaty | weapons, arms, armed, missiles
+REARMAMENT | weapons, arms, armed, missiles | dismantle, reduction, abolition, treaty
+DRUNKENNESS | | dry, moderate, alert
+EDUCATIONAL LEVELS | | dropout, basic, ignorance
+EMIGRATION | leaving, departure, abroad |
+IMMIGRATION | | leaving, departure, abroad
+ETHNOCENTRISM | superiority, bigotry |
+FEDERALISM | | national, concentrated, hierarchical
+UNITARY STATE | national, concentrated, hierarchical |
+FERTILITY | | barren, contraception
+GENDER ROLE | domestic |
+IDEALISM | ideals, ideal |
+ILLITERACY | ignorant, ignorance, dropout |
+LITERACY | | ignorant, ignorance, dropout
+MILITARISM | militant, armed, army, martial | peace, doves
+PACIFISM | peace, doves | militant, armed, army, martial
+MOTIVATION | | bored, idle, reluctant, unwilling
+NATIONALISM | | international, worldwide, globalization
+NEPOTISM | relatives, favors, insiders, corruption, family |
+ORTHODOXY | | reform, dissent, liberal, unconventional, rebel
+OVERPOPULATION | packed, populous, congestion |
+UNDERPOPULATION | | packed, populous, congestion
+PATRIOTISM | | betrayal
+POLITICAL INTEREST | | passive, detached, ignore
+POLITICAL PARTICIPATION | | passive, absent, inactive, boycott, withdraw, silent
+POPULISM | masses, grassroots, ordinary, outsider |
+PREDESTINATION | destined, predetermined, inevitable |
+RECIDIVISM | repeated, habitual, chronic, persistent, recurrence | redemption, recovered, recovery, rehab
+RELIGIOSITY | | skeptic, atheists
+SEPARATISM | separate, split, partition, autonomy |
+SEXUAL ABSTINENCE | purity, restraint |
+SKILLED WORKERS | | labour, casual, simple, routine
+UNSKILLED WORKERS | labour, casual, simple, routine |
+WORK-LIFE BALANCE | | overtime, fatigue, exhaustion, pressure, overload

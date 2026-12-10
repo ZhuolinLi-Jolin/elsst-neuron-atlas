@@ -1,0 +1,14 @@
+{
+ "lens": "logit",
+ "layers": [
+  31
+ ],
+ "null_only": false,
+ "per_stratum": 1000,
+ "lexicon": "lexicon/elsst_poles.json",
+ "lexicon_sha256": "889f59bc13142934c355b27fc222d3c799f6f89a5f6ef701ab768855d5e0f4c4",
+ "lens_sha256": null,
+ "n_top": 2000,
+ "top1pct": 92,
+ "seconds": 66.9
+}

@@ -1,0 +1,103 @@
+# Two-pole (B) lists, part 3: ELSST labels POLITICAL ASYLUM SEEKERS .. ZOOPATHOLOGY (+ EMPLOYERS, EMPLOYEES, MANUAL WORKERS from earlier ranges)
+# Format: LABEL | pole A words (the concept as named) | pole B words (its opposite) | source
+EMPLOYERS | employer, employers, boss, management, owners, managers | employees, workers, staff, labour, workforce, subordinates | written
+EMPLOYEES | employees, workers, staff, labour, workforce, subordinates | employer, employers, boss, management, owners, managers | written
+MANUAL WORKERS | manual, labourers, laborers, factory, industrial, physical | office, clerical, professional, managerial, administrative, salaried | written
+WHITE COLLAR WORKERS | office, clerical, professional, managerial, administrative, salaried | manual, labourers, laborers, factory, industrial, physical | written
+POLITICAL EXTREMISM | extremist, extremism, radical, fanatical, militant, hardline | moderate, moderation, centrist, mainstream, compromise, pragmatic | written
+POLITICAL INTEREST | interested, interest, engaged, attentive, follow, involved | uninterested, apathetic, indifferent, disengaged, bored, apathy | written
+POLITICAL PARTICIPATION | participate, vote, voting, activism, engaged, involvement | abstain, abstention, apathy, disengaged, nonvoting, apathetic | written
+POLITICAL SUPPORT | support, supportive, approve, endorse, loyal, backing | oppose, opposition, disapprove, reject, critical, hostile | written
+POLITICAL UNIFICATION | unification, unity, united, union, merger, unify | division, partition, separation, secession, split, fragmentation | written
+POLLUTION | polluted, pollution, contaminated, dirty, toxic, smog | clean, pristine, fresh, unpolluted, pure, clear | written
+POOR PERSONS | poor, needy, destitute, impoverished, paupers, beggars | rich, wealthy, affluent, millionaires, elite, prosperous | written
+WEALTHY PERSONS | rich, wealthy, affluent, millionaires, elite, prosperous | poor, needy, destitute, impoverished, paupers, beggars | written
+POPULATION GROWTH | growth, growing, increase, rising, expanding, boom | decline, declining, decrease, shrinking, falling, depopulation | written
+POPULATION DECREASE | decline, declining, decrease, shrinking, falling, depopulation | growth, growing, increase, rising, expanding, boom | written
+POPULISM | populism, populist, populists, antiestablishment, people, demagogue | elitism, elite, establishment, technocratic, technocracy, experts | written
+POST-MATERIALISM | postmaterialist, postmaterialism, expression, participation, autonomy, environmental | materialist, materialism, security, economic, order, prosperity | written
+POVERTY | poverty, poor, impoverished, destitute, deprivation, needy | wealth, rich, affluent, prosperity, prosperous, affluence | written
+WEALTH | wealth, rich, affluent, prosperity, prosperous, affluence | poverty, poor, impoverished, destitute, deprivation, needy | written
+PREDESTINATION | predestined, predestination, fate, destiny, preordained, foreordained | free, choice, freedom, chance, autonomy, will | written
+PREJUDICE | prejudice, prejudiced, bias, bigotry, intolerance, stereotypes | tolerance, tolerant, openminded, unbiased, acceptance, fairness | written
+PRESTIGE | prestige, prestigious, esteem, honour, respected, eminent | disrepute, obscurity, lowly, humble, stigma, disgrace | written
+PRIVATE OWNERSHIP | private, privately, owned, proprietary, ownership, proprietor | public, state, collective, communal, nationalized, common | written
+PUBLIC OWNERSHIP | public, state, collective, communal, nationalized, common | private, privately, owned, proprietary, ownership, proprietor | written
+PRIVATE SECTOR | private, business, corporate, commercial, companies, market | public, government, state, civil, municipal, governmental | written
+PUBLIC SECTOR | public, government, state, civil, municipal, governmental | private, business, corporate, commercial, companies, market | written
+PRIVATIZATION | privatization, privatized, private, privatise, market, privately | nationalization, nationalized, state, public, nationalise, government | written
+PRODUCTIVITY | productive, productivity, efficient, efficiency, output, prolific | unproductive, inefficient, idle, wasteful, lazy, sluggish | written
+PROFITS | profit, profits, profitable, gains, earnings, surplus | loss, losses, deficit, unprofitable, bankrupt, debt | written
+PROGRESS | progress, advance, improvement, advancement, forward, development | regression, decline, backward, stagnation, deterioration, decay | written
+PROTECTIONISM | protectionism, protectionist, tariffs, tariff, barriers, quotas | free, liberalization, open, openness, liberalized, unrestricted | written
+PSYCHOLOGICAL WELL-BEING | wellbeing, happy, content, flourishing, satisfied, thriving | distress, unhappy, miserable, anxious, depressed, suffering | written
+QUALITY OF LIFE | good, comfortable, decent, fulfilling, prosperous, satisfying | poor, miserable, harsh, deprived, bleak, hardship | written
+RACISM | racism, racist, racial, bigotry, supremacy, discrimination | antiracism, equality, tolerance, diversity, inclusion, integration | written
+RADICALISM | radical, radicalism, revolutionary, extremist, militant, drastic | moderate, moderation, gradual, reformist, cautious, centrist | written
+REARMAMENT | armament, rearmament, militarization, buildup, arming, rearm | disarmament, disarm, demilitarization, demobilization, disarming | written
+RECIDIVISM | reoffending, recidivism, relapse, repeat, reoffend, recidivist | desistance, rehabilitation, reform, reformed, rehabilitated, reintegration | written
+REGIONALISM | regionalism, regional, autonomy, devolution, local, separatist | centralism, centralization, national, unitary, central, centralized | written
+RELATIONSHIP BREAKDOWN | breakdown, breakup, separation, divorce, estrangement, split | reconciliation, commitment, stable, lasting, harmonious, together | written
+RELIGIOSITY | religious, religiosity, devout, pious, faith, prayer, worship | secular, atheist, irreligious, agnostic, nonreligious, unbeliever | written
+RENEWABLE ENERGY | renewable, solar, wind, green, clean, sustainable | fossil, coal, oil, gas, nonrenewable, petroleum | elsst_pair
+NON-RENEWABLE ENERGY | fossil, coal, oil, gas, nonrenewable, petroleum | renewable, solar, wind, green, clean, sustainable | elsst_pair
+RENTED ACCOMMODATION | rent, rented, renting, tenant, tenants, lease, renter | owned, owner, ownership, homeowner, mortgage, freehold | written
+REPRESENTATIVE DEMOCRACY | representative, representatives, elected, parliament, delegates, parliamentary | direct, referendum, referendums, plebiscite, participatory, initiative | written
+REPUBLIC | republic, republican, president, elected, presidential | monarchy, monarch, king, queen, royal, crown, kingdom | written
+RESILIENCE | resilience, resilient, robust, recover, recovery, adapt | vulnerable, vulnerability, fragile, fragility, collapse, breakdown | written
+RESPONSIBILITY | responsible, responsibility, accountable, duty, diligent, reliable | irresponsible, negligent, careless, unreliable, reckless, neglect | written
+RETIREMENT | retired, retirement, pensioner, pensioners, retire, retiree | working, employed, employment, workforce, career, job | written
+RIGHT TO PRIVACY | privacy, private, confidential, secret, anonymity, personal | surveillance, monitoring, exposure, disclosure, intrusion, tracking | written
+RISK | risk, risky, dangerous, danger, hazardous, uncertain | safe, safety, secure, certain, harmless, protected | written
+RURAL AREAS | rural, countryside, village, villages, farmland, agricultural | urban, city, cities, metropolitan, downtown, suburban | written
+URBAN AREAS | urban, city, cities, metropolitan, downtown, suburban | rural, countryside, village, villages, farmland, agricultural | written
+SATISFACTION | satisfied, satisfaction, content, contentment, pleased, happy | dissatisfied, dissatisfaction, discontent, unhappy, frustrated, displeased | written
+SAVINGS | savings, saving, save, thrift, frugal, savers | spending, debt, borrowing, spend, splurge, indebted | written
+SELF-DISCIPLINE | disciplined, discipline, restraint, selfcontrol, willpower, diligent | impulsive, indulgent, undisciplined, lazy, reckless, careless | written
+SELF-EMPLOYED | selfemployed, freelance, freelancer, entrepreneur, independent, proprietor | employee, employees, employed, salaried, staff, wage | written
+SELF-ESTEEM | confident, confidence, pride, selfworth, proud, selfrespect | insecure, insecurity, worthless, inadequate, shame, inferior | written
+SEPARATISM | separatism, separatist, secession, independence, secessionist, breakaway | unity, unionism, unionist, integration, federal, unified | written
+SEXISM | sexism, sexist, misogyny, chauvinism, patriarchal, discrimination | equality, egalitarian, feminist, respect, fairness, parity | written
+SEXUAL ABSTINENCE | abstinence, abstain, celibacy, celibate, chastity, virgin | promiscuity, promiscuous, sexual, active, casual, intercourse | written
+SHORTAGES | shortage, shortages, scarcity, scarce, lack, deficit | surplus, surpluses, abundance, plenty, glut, excess | written
+SINGLEHOOD (CIVIL STATUS) | single, unmarried, bachelor, spinster, alone, singles | married, marriage, spouse, couple, wed, partnered | written
+SKILLED WORKERS | skilled, qualified, trained, expert, craftsmen, professional | unskilled, untrained, unqualified, manual, labourers, menial | elsst_pair
+UNSKILLED WORKERS | unskilled, untrained, unqualified, manual, labourers, menial | skilled, qualified, trained, expert, craftsmen, professional | elsst_pair
+SLAVERY | slavery, slaves, enslaved, bondage, servitude, slave | freedom, free, emancipation, liberty, liberated, abolition | written
+SLEEP | asleep, sleep, sleeping, sleepy, slumber, dozing | awake, wakeful, alert, waking, insomnia, vigilant | written
+SOCIABILITY | sociable, outgoing, friendly, gregarious, extroverted, social | shy, introverted, reserved, withdrawn, solitary, aloof | written
+SOCIAL ALIENATION | alienation, alienated, estranged, isolated, detached, disconnected | belonging, connected, integrated, engaged, included, community | written
+SOCIAL AND POLITICAL POLARIZATION | polarization, polarized, divided, division, partisan, tribal | consensus, unity, compromise, bipartisan, cohesion, common | written
+SOCIAL CONFORMITY | conformity, conform, conformist, obedience, compliance, conventional | nonconformity, nonconformist, deviance, rebellion, independent, dissent | written
+SOCIAL EXCLUSION | excluded, exclusion, marginalized, marginalization, ostracized, isolation | inclusion, included, integrated, integration, belonging, accepted | written
+SOCIAL INEQUALITY | inequality, unequal, disparity, gap, privilege, stratification | equality, equal, egalitarian, equity, parity, fairness | written
+SOCIAL JUSTICE | justice, fairness, fair, equity, equitable, rights | injustice, unfair, unfairness, inequity, oppression, exploitation | written
+SOCIAL MOBILITY | mobility, upward, advancement, climbing, meritocracy, opportunity | stagnation, immobility, entrenched, stuck, fixed, rigid | written
+SOCIAL STATUS | high, elite, superior, prestigious, upper, privileged | low, lowly, inferior, humble, lower, underprivileged | written
+SOCIAL SUPPORT | support, supportive, help, helping, caring, assistance | neglect, abandoned, isolated, alone, unsupported, lonely | written
+SOCIALISM | socialism, socialist, collective, redistribution, welfare, equality | capitalism, capitalist, market, private, profit, individualism | written
+SOCIO-ECONOMIC STATUS | affluent, wealthy, privileged, educated, professional, upper | poor, deprived, disadvantaged, lower, working, impoverished | written
+SOVEREIGNTY | sovereignty, sovereign, independence, autonomy, selfrule, independent | dependence, subordination, occupation, colonized, annexed, dependent | written
+STATE CONTROL | control, regulation, regulated, state, centralized, planned | freedom, deregulation, market, liberalization, autonomy, free | written
+STATE RESPONSIBILITY | state, government, public, collective, welfare, provision | individual, personal, self, private, selfreliance, family | written
+SUPERSTITION | superstition, superstitious, magic, omens, luck, supernatural | rational, reason, science, skeptical, evidence, empirical | written
+SUSTAINABILITY | sustainable, sustainability, renewable, green, conservation, durable | unsustainable, wasteful, depletion, exploitation, pollution, destructive | written
+TOLERANCE | tolerance, tolerant, accepting, openminded, respect, acceptance | intolerance, intolerant, bigotry, prejudice, hostility, narrowminded | written
+TOTALITARIANISM | totalitarian, totalitarianism, authoritarian, dictatorship, repression, surveillance | democratic, freedom, liberty, pluralism, liberal, openness | written
+TRADITIONALISM | traditional, tradition, traditionalist, custom, conservative, heritage | modern, progressive, innovation, change, secular, contemporary | written
+TRUST | trust, trusting, trustworthy, confidence, faith, reliance | distrust, mistrust, suspicion, suspicious, doubt, skeptical | written
+TRUST IN GOVERNMENT | trust, confidence, legitimacy, support, approval, faith, reliance | distrust, mistrust, cynicism, suspicion, disillusionment, discontent, skepticism | written
+TRUST IN THE CABINET | trust, confidence, legitimacy, support, approval, faith | distrust, mistrust, cynicism, suspicion, disillusionment, discontent | written
+UNDERPOPULATION | underpopulated, sparse, depopulation, empty, deserted, sparsely | overpopulation, overcrowded, crowded, congested, dense, overcrowding | written
+UNEMPLOYMENT | unemployment, unemployed, jobless, idle, redundancy, layoffs | employment, employed, jobs, working, hired, job | elsst_pair
+UNFURNISHED ACCOMMODATION | unfurnished, empty, bare, vacant | furnished, equipped, decorated, furniture | elsst_pair
+UNITARY STATE | unitary, centralized, central, centralism, centralization | federal, federalism, devolution, states, autonomy, federation | written
+UPPER CLASS | upper, aristocracy, aristocratic, elite, wealthy, privileged | lower, working, poor, proletariat, underclass, commoners | written
+WORKING CLASS | working, labourers, proletariat, manual, proletarian, laborers | upper, middle, bourgeois, elite, professional, aristocracy | written
+URBANIZATION | urbanization, urban, cities, city, metropolitan, urbanized | rural, ruralization, countryside, villages, deurbanization, agrarian | written
+VEGETARIANISM | vegetarian, vegan, vegetarians, plant, meatless, herbivore | meat, carnivore, omnivore, beef, meateater, pork | written
+WAR | war, warfare, fighting, combat, hostilities, conflict | peace, peaceful, ceasefire, truce, armistice, reconciliation | written
+WOMEN | women, woman, female, females, feminine, she | men, man, male, males, masculine, he | written
+WORK ETHIC | diligent, hardworking, industrious, dedicated, conscientious, disciplined | lazy, idle, slacker, indolent, careless, sloppy | written
+WORK-LIFE BALANCE | balance, balanced, flexible, leisure, relaxed, harmony | overwork, burnout, overworked, stress, exhausted, workaholic | written
+YOUTH | young, youth, youthful, juvenile, adolescent, teenage | old, elderly, aged, senior, older, adult | written

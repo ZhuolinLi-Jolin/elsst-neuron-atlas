@@ -1,0 +1,100 @@
+# Two-pole (B) lists, part 2: ELSST labels FOOD CONTAMINATION .. POLITICAL ALLEGIANCE (+ BOYS, EMIGRATION from part 1 range)
+# Format: LABEL | pole A words (the concept as named) | pole B words (its opposite) | source
+BOYS | boys, boy, sons, son, brothers, male | girls, girl, daughters, daughter, sisters, female | written
+EMIGRATION | emigration, emigrants, emigrant, emigrate, departures, outflow, exodus | immigration, immigrants, immigrant, arrivals, inflow, newcomers | written
+FOOD SECURITY | secure, security, plenty, abundant, fed, nourished | hunger, insecurity, scarcity, shortage, starving, famine | written
+FOOD INSECURITY | hunger, insecurity, scarcity, shortage, starving, hungry | secure, security, plenty, abundant, fed, nourished | written
+FORCED MIGRATION | forced, coerced, compulsory, involuntary, expelled, displaced | voluntary, chosen, willing, free, elective | written
+FOREIGNERS | foreign, foreigners, foreigner, alien, outsiders, strangers | native, natives, locals, citizens, indigenous, domestic | written
+FREE TRADE | free, liberalization, open, openness, liberalized, unrestricted | protectionism, protectionist, tariffs, tariff, barriers, quotas | written
+FREE WILL | free, choice, freedom, voluntary, autonomy, agency | determinism, determined, fate, destiny, predetermined, inevitable | written
+FREEDOM OF EXPRESSION | expression, speech, free, freedom, outspoken, uncensored | censorship, censored, banned, silenced, gag, suppression | written
+FRIENDS | friends, friend, friendship, companions, allies, buddies | enemies, enemy, strangers, foes, rivals, adversaries | written
+FULL-TIME EMPLOYMENT | full, permanent, regular, salaried, standard, fulltime | part, partial, casual, temporary, hourly, reduced | written
+PART-TIME EMPLOYMENT | part, partial, casual, temporary, hourly, reduced | full, permanent, regular, salaried, standard, fulltime | written
+FURNISHED ACCOMMODATION | furnished, equipped, decorated, furniture | unfurnished, empty, bare, vacant | elsst_pair
+GENDER EQUALITY | equality, equal, parity, egalitarian, fairness, feminism | sexism, patriarchy, inequality, discrimination, misogyny, chauvinism | written
+GENDER ROLE | traditional, breadwinner, housewife, homemaker, patriarchal, conventional | egalitarian, equal, shared, modern, progressive, equality | written
+GIRLS | girls, girl, daughters, daughter, sisters, female | boys, boy, sons, son, brothers, male | written
+GLOBALIZATION | global, globalization, globalized, international, worldwide, interconnected | local, national, protectionism, isolation, isolationism, nationalism | written
+GOVERNMENT ROLE | intervention, regulation, state, public, welfare, subsidies | deregulation, privatization, market, private, laissez, libertarian | written
+GRIEF | grief, grieving, mourning, sorrow, bereavement, loss | joy, happiness, celebration, delight, relief, cheer | written
+GUILT | guilt, guilty, remorse, shame, ashamed, regret | innocent, innocence, pride, proud, blameless, guiltless | written
+HAPPINESS | happy, happiness, joy, joyful, cheerful, content, delighted | unhappy, sad, misery, miserable, sorrow, depressed, unhappiness | written
+HEALTH | healthy, health, fit, wellness, wellbeing, vigorous | ill, illness, sick, disease, sickness, unhealthy | written
+ILL HEALTH | ill, illness, sick, sickness, unwell, unhealthy | healthy, health, fit, well, wellness, wellbeing | written
+HEALTHY EATING | healthy, nutritious, balanced, wholesome, fresh, vegetables | junk, unhealthy, fatty, processed, sugary, greasy | written
+HETEROSEXUALITY | heterosexual, straight, heterosexuality, hetero | gay, homosexual, lesbian, queer, homosexuality | written
+HOMOSEXUALITY | gay, homosexual, lesbian, queer, homosexuality | heterosexual, straight, heterosexuality, hetero | written
+HOMELESSNESS | homeless, homelessness, destitute, evicted, vagrancy, streets | housed, home, homes, residence, homeowner, tenant | written
+HOME OWNERSHIP | own, owner, owners, homeowner, ownership, owned, mortgage | rent, renting, rented, tenant, tenants, renter, landlord | written
+HUMAN RIGHTS | rights, dignity, freedom, liberty, protection, freedoms | violations, abuses, torture, oppression, persecution, repression | written
+HUNGER | hunger, hungry, starving, starvation, malnourished, famished | fed, full, satiated, nourished, sated, satisfied | written
+IDEALISM | idealism, idealistic, idealist, utopian, romantic, visionary | realism, realistic, pragmatic, cynical, pragmatism, practical | written
+ILLITERACY | illiterate, illiteracy, uneducated, unschooled, unlettered | literate, literacy, educated, reading, schooled | elsst_pair
+LITERACY | literate, literacy, educated, reading, schooled, readers | illiterate, illiteracy, uneducated, unschooled, unlettered | elsst_pair
+IMMIGRATION | immigration, immigrants, immigrant, arrivals, inflow, newcomers | emigration, emigrants, emigrant, emigrate, departures, outflow, exodus | written
+IMMORTALITY | immortal, immortality, eternal, everlasting, undying, deathless | mortal, mortality, death, dying, perishable, finite | written
+IMPERIALISM | imperialism, imperial, empire, imperialist, expansionism, conquest | independence, sovereignty, liberation, autonomy, decolonization | written
+IMPRISONMENT | imprisoned, prison, jail, jailed, incarcerated, custody | released, freed, free, freedom, liberty, acquitted | written
+INCOME | rich, wealthy, affluent, prosperous, earnings, comfortable | poor, poverty, broke, penniless, needy, impoverished | written
+LOW INCOME | poor, low, needy, broke, impoverished, poverty | rich, wealthy, affluent, high, prosperous, comfortable | written
+INCOME DISTRIBUTION | equal, equality, egalitarian, redistribution, evenly, equitable | unequal, inequality, disparity, gap, concentrated, inequitable | written
+INDIVIDUALISM | individualism, individualistic, individual, self, independence, autonomy | collectivism, collectivist, collective, community, communal, solidarity | written
+INDUSTRIALIZATION | industrialization, industrial, industrialized, factories, manufacturing, industry | agrarian, agricultural, rural, pastoral, deindustrialization, farming | written
+INFIDELITY | infidelity, unfaithful, affair, cheating, adultery, betrayal | fidelity, faithful, loyal, loyalty, monogamy, devoted | written
+INFLATION | inflation, inflationary, rising, soaring, hyperinflation, pricier | deflation, deflationary, falling, cheaper, declining | written
+INFORMAL ECONOMY | informal, undeclared, unregistered, illegal, black, cash | formal, registered, official, regulated, legal, declared | written
+INNOVATION | innovation, innovative, novel, new, invention, breakthrough | tradition, traditional, conventional, stagnation, outdated, obsolete | written
+INSOLVENCIES | insolvent, insolvency, bankrupt, bankruptcy, default, defaulted | solvent, solvency, profitable, viable, liquidity, healthy | written
+INTEGRATION | integration, integrate, integrated, inclusion, assimilation, cohesion | segregation, exclusion, isolation, separation, marginalization, division | written
+INTELLIGENCE | intelligent, intelligence, smart, clever, bright, brilliant, genius | stupid, dumb, foolish, ignorant, dull, idiot | written
+INTEREST (COGNITIVE PROCESSES) | interested, interest, curious, curiosity, engaged, fascinated | bored, boredom, indifferent, uninterested, disinterest, apathetic | written
+INTERNATIONALISM | internationalism, international, cosmopolitan, global, multilateral, universal | nationalism, nationalist, isolationism, patriotism, sovereignty, protectionism | written
+ISOLATIONISM | isolationism, isolationist, neutrality, isolation, withdrawal, insular | internationalism, engagement, interventionism, multilateral, alliance, cooperation | written
+INTERPERSONAL TRUST | trust, trusting, trustworthy, reliable, faith, confidence, honest | distrust, mistrust, suspicion, suspicious, wary, skeptical, cynical | written
+JEALOUSY | jealousy, jealous, envy, envious, resentment, possessive | trust, trusting, secure, content, generous, admiration | written
+JOB SATISFACTION | satisfied, satisfaction, fulfilled, happy, content, enjoyment | dissatisfied, dissatisfaction, frustrated, unhappy, discontent, miserable | written
+JOB SECURITY | secure, security, stable, permanent, stability, tenure | insecure, insecurity, precarious, temporary, unstable, redundancy | written
+KNOWLEDGE (AWARENESS) | knowledge, aware, awareness, informed, knowledgeable, understanding | ignorance, ignorant, unaware, uninformed, oblivious, clueless | written
+LETHARGY | lethargy, lethargic, sluggish, listless, tired, inactive | energetic, energy, lively, active, vigorous, alert | written
+LIBERALISM | liberal, liberalism, freedom, tolerance, progressive, individual | conservative, authoritarian, traditional, conservatism, illiberal, orthodox | written
+LONELINESS | lonely, loneliness, isolated, isolation, alone, solitary | connected, belonging, companionship, togetherness, company, friendship | written
+LOVE | love, loving, affection, adore, caring, tender | hate, hatred, hostility, contempt, loathing, disgust | written
+LUCK | luck, lucky, fortune, chance, fate, fortunate | effort, merit, hardworking, diligence, skill, talent | written
+MARKET ECONOMY | market, capitalism, capitalist, competition, private, free | planned, socialist, state, command, communism, central | written
+PLANNED ECONOMY | planned, socialist, state, command, communism, central | market, capitalism, capitalist, competition, private, free | written
+MARRIAGE | married, marriage, spouse, wedding, husband, wife | single, unmarried, divorced, bachelor, divorce, separated | written
+MARXISM | marxist, marxism, communist, socialist, proletariat, revolution | capitalist, bourgeois, liberal, market, capitalism, conservative | written
+MASCULINITY | masculine, masculinity, male, manly, men, man | feminine, femininity, female, womanly, women, woman | written
+MASS MEDIA BIAS | bias, biased, partisan, propaganda, slanted, skewed | neutral, impartial, objective, balanced, unbiased, fair | written
+MATERIALISM | materialism, materialistic, wealth, possessions, consumerism, money | spiritual, spirituality, postmaterialist, simplicity, values, meaning | written
+MEMORY | remember, memory, recall, recollection, memorize, remembered | forget, forgetting, forgotten, amnesia, oblivion, forgetful | written
+MEN | men, man, male, males, masculine, he | women, woman, female, females, feminine, she | written
+MENTAL HEALTH | wellbeing, healthy, resilience, calm, stable, balanced | illness, disorder, distress, depression, anxiety, breakdown | written
+MIDDLE CLASS | middle, bourgeois, professional, suburban, comfortable, professionals | working, poor, proletarian, laborers, underclass, manual | written
+MILITARISM | militarism, militarist, militaristic, military, aggressive, hawkish | pacifism, pacifist, antiwar, peaceful, dove, nonviolent | written
+PACIFISM | pacifism, pacifist, antiwar, peaceful, nonviolent, nonviolence | militarism, militarist, militaristic, military, aggressive, hawkish | written
+MINORITY GROUPS | minority, minorities, marginalized, small, subordinate | majority, dominant, mainstream, prevailing, majorities | written
+MISINFORMATION | misinformation, misleading, false, inaccurate, rumour, myths | accurate, correct, true, factual, verified, reliable | written
+MODERNIZATION | modern, modernization, modernize, progress, development, contemporary | traditional, tradition, backward, premodern, old, outdated | written
+MONARCHY | monarchy, monarch, king, queen, royal, crown, kingdom | republic, republican, president, elected, presidential | written
+MONOPOLIES | monopoly, monopolies, dominant, cartel, concentrated, monopolistic | competition, competitive, rivals, competitors, plural, fragmented | written
+MORAL BEHAVIOUR | moral, ethical, honest, virtuous, good, righteous | immoral, unethical, dishonest, wicked, evil, corrupt | written
+MOTIVATION | motivated, motivation, driven, eager, determined, enthusiastic | unmotivated, apathetic, lazy, indifferent, demotivated, listless | written
+NATIONALISM | nationalism, nationalist, patriotic, sovereignty, national, nation | internationalism, cosmopolitan, global, globalist, multilateral, universal | written
+NATIONALIZATION | nationalization, nationalized, state, public, nationalise, government | privatization, privatized, private, privatise, market, privately | written
+NEPOTISM | nepotism, cronyism, favouritism, patronage, connections, favoritism | meritocracy, merit, fairness, impartial, competence, impartiality | written
+NEUTRALITY | neutral, neutrality, impartial, nonaligned, unaligned | aligned, allied, partisan, belligerent, alliance | written
+OBEDIENCE | obedience, obedient, obey, compliance, submissive, conformity | disobedience, disobedient, defiance, rebellious, rebellion, defiant | written
+OBESITY | obese, obesity, overweight, fat, heavy, plump | thin, slim, lean, underweight, skinny, slender | written
+OPPOSITION PARTIES | opposition, opposing, critics, dissent, challengers, opponents | government, ruling, incumbent, governing, incumbents, administration | written
+OPTIMISM | optimism, optimistic, hopeful, positive, confident, hope | pessimism, pessimistic, hopeless, negative, gloomy, despair | written
+PESSIMISM | pessimism, pessimistic, hopeless, negative, gloomy, despair | optimism, optimistic, hopeful, positive, confident, hope | written
+ORTHODOXY | orthodox, orthodoxy, traditional, conventional, doctrine, dogma | heterodox, heresy, heretical, unorthodox, reformist, dissenting | written
+OVERPOPULATION | overpopulation, overcrowded, crowded, congested, dense, overcrowding | underpopulated, sparse, depopulation, empty, deserted, sparsely | written
+PAIN | pain, painful, ache, suffering, hurt, agony | comfort, relief, painless, ease, pleasure, soothing | written
+PARTICIPATION | participation, participate, involvement, engaged, active, involved | abstention, passive, apathy, disengaged, withdrawal, inactive | written
+PATRIOTISM | patriotism, patriotic, patriot, loyal, pride, flag | unpatriotic, disloyal, traitor, treason, cosmopolitan, indifferent | written
+PEACE | peace, peaceful, ceasefire, truce, harmony, calm | war, warfare, conflict, violence, fighting, hostilities | written
+PERSONAL EFFICACY | efficacy, capable, confident, competent, empowered, control | helpless, powerless, incapable, hopeless, fatalistic, inadequate | written

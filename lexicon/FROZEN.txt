@@ -1,0 +1,20 @@
+Lexicon frozen 2026-12-06, before any ELSST concept was scored.
+Scoring and assignment rules are fixed by the script hashes below.
+
+889f59bc13142934c355b27fc222d3c799f6f89a5f6ef701ab768855d5e0f4c4  lexicon/elsst_poles.json
+a4027c527ca8044e85826252864d8bcd1396eca24f5d1669fd78d1d440b356c3  lexicon/poles_part1.txt
+1624dae5154b68d7d2799cf8dd6c28140b5fe02dd57af89ad9cf9512c6704119  lexicon/poles_part2.txt
+420dba7183dda40610d9706df6017bb56e1949b31db5f97a5a4500d346fecc74  lexicon/poles_part3.txt
+a5bfc6ddcd174f42a4acf96f7175e48e09f90d3510e9e512fe5dc50a89a524ed  lexicon/poles_additions.txt
+0115e0320cf6b905a45566a89d485bc745a9c14f668c3a92ebb70d453ab49622  scripts/build_lexicon.py
+dd94ed2d1a6154f1ff1e7364e5f1b0c8a42480d3a0ce4b7a5f26f2f76195aeb2  assets/elsst/ELSST_R7_concepts.csv
+4d10edc7e81972aa8682ac572ce701500a7f328b4b74810c491d27decccd53fa  scripts/score.py
+87959e75fc0893083d99b966a1b0cac0ae76edefbc108e9e71fee7f5c8104635  scripts/assign.py
+
+scripts/build_lexicon.py and scripts/score.py read the tokenizer from
+assets/qwen_tensors/tokenizer.json, the Qwen3.5-4B tokenizer.json at revision
+851bf6e (sha256 5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42).
+The versions that produced results/ read the same file from another path and
+differ from the files above only in that line. Their hashes:
+  scripts/build_lexicon.py  dd6fc977e962c9d10825ba9721d7b3892d9512050de8552fe1a922c048b94e51
+  scripts/score.py          5536f6001933d8551dd55cad0c86662f631b81d4c8f029ea37e90d334772cfed
