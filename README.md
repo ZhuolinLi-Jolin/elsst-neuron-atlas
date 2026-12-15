@@ -2,7 +2,7 @@
 
 This project maps the concepts of the European Language Social Science Thesaurus (ELSST, release 7) onto the MLP neurons of Qwen3.5-4B. It reads each neuron's output direction through the J++ lens and scores it against word lists for every concept. It then names the neurons that pass fixed statistical rules. Only weights are used: there are no forward passes, and no GPU is needed.
 
-A named neuron reads like this: `L26.N4321 · TRUST: trust↔distrust (+)`. When the neuron is positively active, it pushes the model's final representation toward the *trust* words and away from the *distrust* words. A name describes what a neuron writes, not when it fires (see [Limits](#limits)).
+A named neuron reads like this: `L22.N8123 · TRUST [trust↔distrust]: toward trust`. When the neuron is positively active, it raises the *trust* words in the model's final representation. A name can also say `away from`: `L24.N8150 · RENTED ACCOMMODATION [rent↔owned]: away from rent` lowers the *rent* words, which does not mean that it raises the *owned* words. A name describes what a neuron writes, not when it fires (see [Limits](#limits)).
 
 The lexicon and the scoring and assignment scripts were frozen before any concept was scored. Their hashes are in `lexicon/FROZEN.txt`.
 
@@ -14,6 +14,7 @@ The lexicon and the scoring and assignment scripts were frozen before any concep
 | T (topic) | 3,218 | 536 | 361 | 9,188 | 4,726 |
 
 - 9,376 neurons in layers 0–30 are named, and 6,840 of them have at least one non-literal concept. In layer 31, read with the logit lens, 376 concepts pass and 654 neurons are named.
+- Of the 9,376 neurons named in layers 0–30, 4,202 (45%) mainly raise the words of the pole they favour, 4,041 (43%) mainly lower the words of the opposite pole, and 1,133 (12%) do both (see [Names](#names-scriptsname_atlaspy)).
 - Named neurons fall into two layer bands, layers 5–11 and layers 20–30.
 - 77% of the J++ pairs also pass under the R lens, and 46% pass under the logit lens.
 - The neurons form 224 numbered regions: 48 are stable, 79 moderate and 97 unstable. The largest three are R001, a good-versus-bad valence axis (423 neurons, peak layer 22); R002, education and school (245 neurons); and R003, female versus male (235 neurons).
@@ -32,7 +33,7 @@ assets/elsst/          ELSST release 7 concepts (CSV)
 assets/jpp_release/    J++ lens release files (licence, checksums, reader); lens weights are downloaded
 assets/qwen_tensors/   safetensors index; model tensors and tokenizer are downloaded
 lexicon/               pole word lists, the built lexicon (elsst_poles.json) and FROZEN.txt
-scripts/               lexicon builder, wiring check, scoring, assignment, regions, tests
+scripts/               lexicon builder, wiring check, scoring, assignment, names, regions, tests
 results/               concept and neuron tables, summary, null records, regions
 ```
 
@@ -67,13 +68,13 @@ For neuron (l, i), let d = `down_proj[l][:, i]` and y = (1 + w) ⊙ (J_l d). Let
 
 S = (mean_{t∈A} W[t] − mean_{t∈B} W[t]) · y / √(yᵀ Σ y)
 
-S is the mean vocabulary z-score of the pole-A tokens minus that of the pole-B tokens. S does not depend on the scale of y, so the RMS normalisation cancels. S > 0 means the neuron writes toward pole A when it is positively active. SwiGLU channels can be negative, so the sign is kept.
+S is the mean vocabulary z-score of the pole-A tokens minus that of the pole-B tokens. S does not depend on the scale of y, so the RMS normalisation cancels. S > 0 means that the neuron, when positively active, favours pole A over pole B. It can do so by raising the A words, by lowering the B words, or both (see [Names](#names-scriptsname_atlaspy)). SwiGLU channels can be negative, so the sign is kept.
 
 Each pole is split into two fixed halves, which gives two half scores, S₁ and S₂. The **replication score** is
 
 R = min(|S₁|, |S₂|) if S₁ and S₂ have the same sign, else 0.
 
-R is large only when both halves of both poles agree. This excludes *literal* neurons, which write one pole word strongly and the rest weakly. Layers 22–30 contain such a neuron for almost any token, so the largest |S| over all neurons is usually a literal neuron, even for random word lists. In the synthetic test, a neuron whose own top-4 tokens formed pole A reached |S| = 5.1, below the null 95th percentile of the maximum |S| (5.9). Its two halves agreed (+5.2 and +5.1), so R detects it.
+R is large only when both half scores agree. This excludes *literal* neurons, which write one pole word strongly and the rest weakly. Layers 22–30 contain such a neuron for almost any token, so the largest |S| over all neurons is usually a literal neuron, even for random word lists. In the synthetic test, a neuron whose own top-4 tokens formed pole A reached |S| = 5.1, below the null 95th percentile of the maximum |S| (5.9). Its two halves agreed (+5.2 and +5.1), so R detects it.
 
 ### Lexicon
 
@@ -136,6 +137,21 @@ Steps 1 and 2 decide which pairs are assigned. Steps 3–5 add labels and compar
 
 Each run keeps the top 2,000 neurons per concept by R. A concept whose 2,000th neuron still passes the threshold is flagged `truncated`. No concept in the J++ run is truncated.
 
+### Names (`scripts/name_atlas.py`)
+
+S is a difference between two poles, so a large |S| can come from one pole alone. The name of a neuron states which one. The favoured pole is A if S > 0 and B otherwise. The toward share is the part of |S| supplied by the mean z-score of the favoured pole; the opposite pole supplies the rest.
+
+| Toward share | `direction` | Meaning |
+| --- | --- | --- |
+| ≥ 0.75 | `toward` | raises the favoured pole's words |
+| 0.25–0.75 | `both` | raises one pole and lowers the other |
+| ≤ 0.25 | `away` | lowers the opposite pole's words |
+
+- **Format.** `LABEL [axis]: toward w, away from w`. The axis is `a↔b` for a B contrast and `vs neighbours` for a T contrast. A neuron assigned to several concepts is named after the one with the largest R relative to its threshold.
+- **Words.** `writes_toward` and `writes_away_from` list up to four pole words that the neuron moves most in that direction, strongest first, each with |z| ≥ 3. The strongest word is always listed. A column is empty when the direction does not claim that end.
+- **Scope.** Names do not affect scores, tests, assignments or regions.
+- **External check.** `scripts/check_names_neuronpedia.py` compares the names of 200 random neurons with the J++ token lists that [Neuronpedia](https://www.neuronpedia.org/qwen3.5-4b) publishes for the same model, which hold the 20 strongest tokens at each end. Of 225 claimed ends, 155 (69%) have a matching token at that end, 70 match at neither end, and none matches only at the opposite end.
+
 ### Regions (`scripts/regions.py`)
 
 Neurons that write the same concept axis are grouped into numbered regions. Neighbouring channel indices have no spatial meaning in a transformer, so a region is a functional group. Its layer span is reported with it.
@@ -161,7 +177,8 @@ Neurons that write the same concept axis are grouped into numbered regions. Neig
 
 - `concepts.csv`: one row per lexicon entry. It gives the status, pole words, max R, threshold, p under each null, q, BH decision, numbers of semantic and lexical neurons, peak layer, and the same decisions under the other lenses and for layer 31.
 - `concept_neurons.csv`: one row per assigned (concept, neuron) pair. It gives S, sign, R, rank by R, split-half scores, the lexical flag with the dominant word and its share, and S and pass status under the R lens and the logit lens.
-- `neuron_atlas.csv`: one row for each of the 294,912 neurons (layers 0–31). An assigned neuron carries the name of its best concept (the largest |S| relative to its threshold), the words it writes toward and its number of concepts. Unassigned neurons have no name.
+- `neuron_atlas.csv`: one row for each of the 294,912 neurons (layers 0–31). An assigned neuron carries its name, direction, the words it raises and lowers, and its number of concepts. Unassigned neurons have no name.
+- `pole_share.csv`, `pole_share.json`: for each assigned pair, the mean z-score of each pole, the toward share, the direction and the words; and the counts by direction.
 - `concept_layer_profile.csv`: assigned neurons and max |S| per layer for each concept.
 - `summary.json`, `summary.md`: counts, thresholds, the null calibration check and lens agreement.
 - `runs/`: the run script, the run settings of each scoring run (`*.json`) and its null rows (`*_nulls.json`). The raw score arrays (`*.npz`, about 95 MB each) are not stored; `score.py` regenerates them (see [Reproduce](#reproduce)).
@@ -201,11 +218,14 @@ python scripts/score.py --lens r     --out results/runs/r.npz
 python scripts/score.py --lens logit --out results/runs/logit.npz
 python scripts/score.py --lens logit --layers 31 --out results/runs/logit31.npz
 python scripts/assign.py --main results/runs/jpp.npz --compare results/runs/r.npz results/runs/logit.npz --l31 results/runs/logit31.npz
+python scripts/name_atlas.py
 python scripts/report.py --resultdir results
 python scripts/test_regions.py
 python scripts/regions.py --out results/regions
 python scripts/regions_report.py --dir results/regions
 ```
+
+`python scripts/check_names_neuronpedia.py` repeats the external check of the names. It needs network access.
 
 ## Limits
 

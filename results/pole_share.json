@@ -1,0 +1,46 @@
+{
+ "rule": {
+  "toward_at_least": 0.75,
+  "away_at_most": 0.25,
+  "word_min_abs_z": 3.0,
+  "max_words": 4
+ },
+ "pairs_L0_30": {
+  "B_nonliteral": {
+   "n": 8004,
+   "toward": 2725,
+   "both": 2891,
+   "away": 2388
+  },
+  "B_literal": {
+   "n": 946,
+   "toward": 481,
+   "both": 2,
+   "away": 463
+  },
+  "T_nonliteral": {
+   "n": 4462,
+   "toward": 2232,
+   "both": 92,
+   "away": 2138
+  },
+  "T_literal": {
+   "n": 4726,
+   "toward": 2418,
+   "both": 1,
+   "away": 2307
+  }
+ },
+ "neurons_L0_30": {
+  "n": 9376,
+  "toward": 4202,
+  "both": 1133,
+  "away": 4041
+ },
+ "neurons_L31": {
+  "n": 654,
+  "toward": 311,
+  "both": 15,
+  "away": 328
+ }
+}

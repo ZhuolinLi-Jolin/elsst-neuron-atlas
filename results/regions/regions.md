@@ -181,18 +181,18 @@ The 97 unstable regions are listed in `regions.csv` only, without a gist.
 
 | Neuron | Orientation | \|cos\| to axis | Atlas name | n_concepts |
 | --- | --- | --- | --- | --- |
-| L23.N2093 | -1 | 0.96 | POLITICAL SUPPORT: support↔oppose (−) | 27 |
-| L10.N7743 | +1 | 0.94 | HAPPINESS: happy↔unhappy (+) | 5 |
-| L31.N356 | -1 | 0.94 | PSYCHOLOGICAL WELL-BEING: wellbeing↔distress (−) | 36 |
-| L19.N1956 | +1 | 0.94 | POLLUTION: polluted↔clean (−) | 22 |
-| L15.N4873 | -1 | 0.94 | JOB SATISFACTION: satisfied↔dissatisfaction (−) | 23 |
-| L8.N8161 | +1 | 0.93 | ANGER: anger↔calm (−) | 7 |
-| L16.N8898 | +1 | 0.92 | HAPPINESS: happy↔unhappy (+) | 4 |
-| L23.N7667 | -1 | 0.92 | HAPPINESS: happy↔unhappy (−) | 20 |
-| L27.N258 | +1 | 0.92 | ENVIRONMENTAL QUALITY: clean↔polluted (+) | 8 |
-| L5.N3938 | +1 | 0.92 | LOVE: love↔hate (+) | 4 |
-| L22.N802 | -1 | 0.92 | HAPPINESS: happy↔unhappy (−) | 19 |
-| L5.N2114 | +1 | 0.91 | HAPPINESS: happy↔unhappy (+) | 6 |
+| L23.N2093 | -1 | 0.96 | POLITICAL SUPPORT [support↔oppose]: toward hostile, away from supportive | 27 |
+| L10.N7743 | +1 | 0.94 | HAPPINESS [happy↔unhappy]: toward cheerful, away from misery | 5 |
+| L31.N356 | -1 | 0.94 | PSYCHOLOGICAL WELL-BEING [wellbeing↔distress]: toward distress | 36 |
+| L19.N1956 | +1 | 0.94 | POLLUTION [polluted↔clean]: toward clean, away from dirty | 22 |
+| L15.N4873 | -1 | 0.94 | JOB SATISFACTION [satisfied↔dissatisfaction]: toward unhappy, away from happy | 23 |
+| L8.N8161 | +1 | 0.93 | ANGER [anger↔calm]: toward serene, away from angry | 7 |
+| L16.N8898 | +1 | 0.92 | HAPPINESS [happy↔unhappy]: away from miserable | 4 |
+| L23.N7667 | -1 | 0.92 | HAPPINESS [happy↔unhappy]: toward misery, away from joyful | 20 |
+| L27.N258 | +1 | 0.92 | ENVIRONMENTAL QUALITY [clean↔polluted]: away from contaminated | 8 |
+| L5.N3938 | +1 | 0.92 | LOVE [love↔hate]: toward loving, away from disgust | 4 |
+| L22.N802 | -1 | 0.92 | HAPPINESS [happy↔unhappy]: toward unhappy, away from happy | 19 |
+| L5.N2114 | +1 | 0.91 | HAPPINESS [happy↔unhappy]: toward delighted, away from misery | 6 |
 
 ### L24.N8150 → R080: renting
 
@@ -205,18 +205,18 @@ The 97 unstable regions are listed in `regions.csv` only, without a gist.
 
 | Neuron | Orientation | \|cos\| to axis | Atlas name | n_concepts |
 | --- | --- | --- | --- | --- |
-| L25.N1870 | +1 | 0.92 | RENTED ACCOMMODATION: rent↔owned (+) | 3 |
-| L31.N7824 | +1 | 0.91 | RENTED ACCOMMODATION: rent↔owned (+) | 3 |
-| L24.N8150 | -1 | 0.89 | RENTED ACCOMMODATION: rent↔owned (−) | 3 |
-| L30.N2050 | -1 | 0.71 | RENTED ACCOMMODATION: rent↔owned (−) | 1 |
-| L29.N7850 | -1 | 0.67 | HOME OWNERSHIP: own↔rent (+) | 2 |
-| L29.N4514 | -1 | 0.66 | RENTED ACCOMMODATION: rent↔owned (−) | 2 |
-| L29.N8174 | +1 | 0.65 | RENTED ACCOMMODATION: rent↔owned (+) | 2 |
-| L25.N9055 | +1 | 0.65 | RENTED ACCOMMODATION: rent↔owned (+) | 2 |
-| L25.N2848 | -1 | 0.63 | HOME OWNERSHIP: own↔rent (+) | 2 |
-| L29.N7418 | +1 | 0.63 | HOME OWNERSHIP: own↔rent (−) | 2 |
-| L31.N2261 | -1 | 0.63 | HOME OWNERSHIP: own↔rent (+) | 2 |
-| L30.N5420 | +1 | 0.63 | RENTED ACCOMMODATION: rent↔owned (+) | 1 |
+| L25.N1870 | +1 | 0.92 | RENTED ACCOMMODATION [rent↔owned]: toward rent | 3 |
+| L31.N7824 | +1 | 0.91 | RENTED ACCOMMODATION [rent↔owned]: toward rent | 3 |
+| L24.N8150 | -1 | 0.89 | RENTED ACCOMMODATION [rent↔owned]: away from rent | 3 |
+| L30.N2050 | -1 | 0.71 | RENTED ACCOMMODATION [rent↔owned]: away from tenants | 1 |
+| L29.N7850 | -1 | 0.67 | HOME OWNERSHIP [own↔rent]: away from rent | 2 |
+| L29.N4514 | -1 | 0.66 | RENTED ACCOMMODATION [rent↔owned]: away from rent | 2 |
+| L29.N8174 | +1 | 0.65 | RENTED ACCOMMODATION [rent↔owned]: toward rent | 2 |
+| L25.N9055 | +1 | 0.65 | RENTED ACCOMMODATION [rent↔owned]: toward tenant | 2 |
+| L25.N2848 | -1 | 0.63 | HOME OWNERSHIP [own↔rent]: away from rent | 2 |
+| L29.N7418 | +1 | 0.63 | HOME OWNERSHIP [own↔rent]: toward tenant | 2 |
+| L31.N2261 | -1 | 0.63 | HOME OWNERSHIP [own↔rent]: away from rent | 2 |
+| L30.N5420 | +1 | 0.63 | RENTED ACCOMMODATION [rent↔owned]: toward tenants | 1 |
 
 ### L27.N3243 → R067: trust vs suspicion
 
@@ -229,18 +229,18 @@ The 97 unstable regions are listed in `regions.csv` only, without a gist.
 
 | Neuron | Orientation | \|cos\| to axis | Atlas name | n_concepts |
 | --- | --- | --- | --- | --- |
-| L23.N1370 | +1 | 0.84 | INTERPERSONAL TRUST: trust↔distrust (+) | 2 |
-| L26.N1216 | -1 | 0.81 | INTERPERSONAL TRUST: trust↔distrust (−) | 2 |
-| L31.N7512 | +1 | 0.81 | INTERPERSONAL TRUST: trust↔distrust (+) | 1 |
-| L22.N8123 | +1 | 0.77 | TRUST: trust↔distrust (+) | 2 |
-| L27.N3216 | -1 | 0.77 | INTERPERSONAL TRUST: trust↔distrust (−) | 2 |
-| L31.N8744 | -1 | 0.75 | TRUST: trust↔distrust (−) | 3 |
-| L25.N4233 | +1 | 0.74 | INTERPERSONAL TRUST: trust↔distrust (+) | 2 |
-| L27.N3243 | -1 | 0.71 | TRUST: trust↔distrust (−) | 2 |
-| L25.N2934 | +1 | 0.69 | TRUST: trust↔distrust (+) | 2 |
-| L26.N1704 | +1 | 0.69 | INTERPERSONAL TRUST: trust↔distrust (+) | 2 |
-| L26.N8868 | +1 | 0.66 | INTERPERSONAL TRUST: trust↔distrust (+) | 1 |
-| L20.N4305 | +1 | 0.64 | INTERPERSONAL TRUST: trust↔distrust (+) | 2 |
+| L23.N1370 | +1 | 0.84 | INTERPERSONAL TRUST [trust↔distrust]: toward trust | 2 |
+| L26.N1216 | -1 | 0.81 | INTERPERSONAL TRUST [trust↔distrust]: away from faith | 2 |
+| L31.N7512 | +1 | 0.81 | INTERPERSONAL TRUST [trust↔distrust]: toward trust | 1 |
+| L22.N8123 | +1 | 0.77 | TRUST [trust↔distrust]: toward trust | 2 |
+| L27.N3216 | -1 | 0.77 | INTERPERSONAL TRUST [trust↔distrust]: away from trust | 2 |
+| L31.N8744 | -1 | 0.75 | TRUST [trust↔distrust]: toward doubt | 3 |
+| L25.N4233 | +1 | 0.74 | INTERPERSONAL TRUST [trust↔distrust]: toward trust | 2 |
+| L27.N3243 | -1 | 0.71 | TRUST [trust↔distrust]: toward doubt | 2 |
+| L25.N2934 | +1 | 0.69 | TRUST [trust↔distrust]: away from suspicion | 2 |
+| L26.N1704 | +1 | 0.69 | INTERPERSONAL TRUST [trust↔distrust]: toward reliable | 2 |
+| L26.N8868 | +1 | 0.66 | INTERPERSONAL TRUST [trust↔distrust]: toward trust | 1 |
+| L20.N4305 | +1 | 0.64 | INTERPERSONAL TRUST [trust↔distrust]: toward trust | 2 |
 
 ## Limits
 

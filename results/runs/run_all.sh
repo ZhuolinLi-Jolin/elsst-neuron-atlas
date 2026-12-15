@@ -11,5 +11,6 @@ echo "=== score logit31 $(date +%T)"
 "$PY" -I scripts/score.py --lens logit --layers 31 --out results/runs/logit31.npz
 echo "=== assign $(date +%T)"
 "$PY" -I scripts/assign.py --main results/runs/jpp.npz --compare results/runs/r.npz results/runs/logit.npz --l31 results/runs/logit31.npz --outdir results
+"$PY" -I scripts/name_atlas.py
 "$PY" -I scripts/report.py --resultdir results
 echo "=== done $(date +%T)"

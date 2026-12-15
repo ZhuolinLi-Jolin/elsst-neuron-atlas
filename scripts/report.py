@@ -1,5 +1,5 @@
-"""Write results/summary.md from assign.py outputs: coverage, layer distribution, null
-calibration, lens agreement, worked examples, and limits.
+"""Write results/summary.md from assign.py and name_atlas.py outputs: coverage, layer distribution,
+write directions, null calibration, lens agreement, worked examples, and limits.
 Usage: report.py [--resultdir results] [--examples LABEL ...]
 """
 from __future__ import annotations
@@ -35,6 +35,7 @@ def main():
     concepts = read_csv(R / "concepts.csv")
     pairs = read_csv(R / "concept_neurons.csv")
     lenses = [c[2:] for c in pairs[0].keys() if c.startswith("S_") and c not in ("S_half1", "S_half2")] if pairs else []
+    share = {(p["label"], p["kind"], p["neuron"]): p for p in read_csv(R / "pole_share.csv")}
     by_concept = defaultdict(list)
     for p in pairs:
         by_concept[(p["label"], p["kind"])].append(p)
@@ -68,6 +69,19 @@ def main():
     for l, n in enumerate(byl):
         L.append(f"L{l:<3d}{n:6d} {bar(n, top)}")
     L.append("```")
+
+    ps = json.loads((R / "pole_share.json").read_text(encoding="utf-8"))
+    L.append("\n## Write directions\n")
+    L.append("S is a difference between two poles, so one pole alone can give a neuron a high score. The table splits pairs and "
+             f"neurons by the share of |S| that the favoured pole supplies: at least {ps['rule']['toward_at_least']:.0%} is `toward` (it raises that pole's words), "
+             f"at most {ps['rule']['away_at_most']:.0%} is `away` (it lowers the opposite pole's words), and the rest is `both`. "
+             "The values of each pair are in `pole_share.csv`.\n")
+    L.append("| | Count | Toward | Both | Away |")
+    L.append("| --- | --- | --- | --- | --- |")
+    labels = {"B_nonliteral": "B pairs, non-literal", "B_literal": "B pairs, literal",
+              "T_nonliteral": "T pairs, non-literal", "T_literal": "T pairs, literal"}
+    for nm, c in [(labels[k], v) for k, v in ps["pairs_L0_30"].items()] + [("Named neurons, L0–30", ps["neurons_L0_30"]), ("Named neurons, L31", ps["neurons_L31"])]:
+        L.append(f"| {nm} | {c['n']} | " + " | ".join(f"{c[k]} ({c[k] / c['n']:.0%})" for k in ("toward", "both", "away")) + " |")
 
     L.append("\n## Null calibration\n")
     L.append("Each size stratum has 1,000 null rows per null. The table gives the 95th percentile of the null concept statistic "
@@ -116,7 +130,7 @@ def main():
         L.append(f"- {sum(len(v) >= 5 for v in cnt.values())} of the {len(cnt)} named neurons are assigned to 5 or more concepts. "
                  "They write a direction shared by several concepts, such as valence. `neuron_atlas.csv` names each neuron after "
                  "its strongest concept only, so read the name together with `n_concepts`.\n")
-        L.append("| Neuron | Concepts | First 12 concepts ([T] = topic contrast; +/− = pole written toward) |")
+        L.append("| Neuron | Concepts | First 12 concepts ([T] = topic contrast; +/− = sign of S) |")
         L.append("| --- | --- | --- |")
         for n, v in sorted(cnt.items(), key=lambda kv: -len(kv[1]))[:12]:
             L.append(f"| {n} | {len(v)} | {', '.join(sorted(v)[:12])} |")
@@ -135,13 +149,20 @@ def main():
                 continue
             L.append(f"- Max R {c['max_R']} (threshold {c['threshold']}), p {c['p']}, q {c['q']}; max-|S| test q {c['q_absS']}; "
                      f"{c['n_neurons']} neurons ({c['n_semantic']} non-literal)\n")
+            allp = [share[(lab, kind, p["neuron"])] for p in by_concept[(lab, kind)] if p["lens"] == summ["main_lens"]]
+            if allp:
+                n = lambda s, d: sum((float(x["S"]) > 0) == s and x["direction"] == d for x in allp)
+                L.append(f"- Directions in layers 0–30: {sum(float(x['S']) > 0 for x in allp)} neurons favour pole A ({n(True, 'toward')} toward A, "
+                         f"{n(True, 'both')} both, {n(True, 'away')} away from B) and {sum(float(x['S']) < 0 for x in allp)} favour pole B "
+                         f"({n(False, 'toward')} toward B, {n(False, 'both')} both, {n(False, 'away')} away from A)\n")
             ps = sorted(by_concept[(lab, kind)], key=lambda p: -abs(float(p["S"])))[: args.n_top]
             if ps:
-                head = "| Neuron | S | R | Halves | Literal | Top word (share) |" + "".join(f" S_{x} | pass_{x} |" for x in lenses)
+                head = "| Neuron | S | Writes toward | Writes away from | R | Halves | Literal | Top word (share) |" + "".join(f" S_{x} | pass_{x} |" for x in lenses)
                 L.append(head)
-                L.append("|" + " --- |" * (6 + 2 * len(lenses)))
+                L.append("|" + " --- |" * (8 + 2 * len(lenses)))
                 for p in ps:
-                    row = (f"| {p['neuron']} ({p['lens']}) | {float(p['S']):+.2f} | {float(p['R']):.2f} | {float(p['S_half1']):+.2f} / {float(p['S_half2']):+.2f} | "
+                    x = share[(lab, kind, p["neuron"])]
+                    row = (f"| {p['neuron']} ({p['lens']}) | {float(p['S']):+.2f} | {x['writes_toward']} | {x['writes_away_from']} | {float(p['R']):.2f} | {float(p['S_half1']):+.2f} / {float(p['S_half2']):+.2f} | "
                            f"{'yes' if p['lexical'] == '1' else ''} | {p['top_word']} ({float(p['top_word_share']):.0%}) |")
                     for x in lenses:
                         row += f" {p['S_' + x]} | {p['pass_' + x]} |"
